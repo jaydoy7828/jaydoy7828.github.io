@@ -1,5 +1,7 @@
 # Chenghao Xiang (项承昊)
 
+<img src="./profile.jpg" alt="Portrait of Chenghao Xiang" width="160">
+
 Department of Mathematics, Shanghai University
 
 I defended my Ph.D. dissertation in Applied Mathematics at Shanghai University in November 2026. My doctoral advisor was Professor Fayou Zhao.
@@ -8,6 +10,8 @@ I defended my Ph.D. dissertation in Applied Mathematics at Shanghai University i
 - Email2: [chenghaoxiangwz@163.com](mailto:chenghaoxiangwz@163.com)
 - ORCID: [0009-0001-4001-455X](https://orcid.org/0009-0001-4001-455X)
 - [Curriculum Vitae](./ncv.pdf)
+
+<!-- academic-profile-end -->
 
 ## Research Interests
 
@@ -45,7 +49,7 @@ My current work includes sharp constants for fractional Hardy-Littlewood maximal
 
 ## Conference Participation
 
-- **August 2026** · China–Japan–Korea (CJK) Workshop for Young Researchers in Functional Analysis, Seoul National University, Seoul, South Korea. **Oral presentation** — “Fractional Triangular Maximal Operators on Locally Finite Trees.” <a href="./cjk2026talk.jpg" style="display:inline-block;padding:2px 8px;border:1px solid currentColor;border-radius:5px;font-size:0.9em;text-decoration:none;">Photo</a>
+- **August 2026** · China–Japan–Korea (CJK) Workshop for Young Researchers in Functional Analysis, Seoul National University, Seoul, South Korea. **Oral presentation** — “Fractional Triangular Maximal Operators on Locally Finite Trees.” 
 - **April 2025** · Conference on Harmonic Analysis and Its Applications, Shanghai University, Shanghai, China. **Organizing committee member.**
 - **November 2024** · 6th BYMAT (Bring Young Mathematicians Together) Conference, University of Valladolid, Valladolid, Spain. Attended.
 - **November 2023** · Harmonic Analysis Workshop, Shanghai University, Shanghai, China. **Organizing committee member and oral presenter.** Talk — “Sharp Constants for Fractional Hardy–Littlewood Maximal Operators on Finite Graphs.”
