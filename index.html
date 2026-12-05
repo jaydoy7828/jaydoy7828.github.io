@@ -1,14 +1,27 @@
 ---
 layout: null
+title: Chenghao Xiang (项承昊)
 ---
 {% capture homepage_markdown %}{% include_relative README.md %}{% endcapture %}
 {% assign homepage_sections = homepage_markdown | split: '<!-- academic-profile-end -->' %}
+{% assign homepage_title = page.title %}
+{% if homepage_sections.size == 2 %}
+  {% assign profile_markdown = homepage_sections[0] | lstrip %}
+  {% capture newline %}
+{% endcapture %}
+  {% assign first_line = profile_markdown | split: newline | first %}
+  {% assign heading_prefix = first_line | slice: 0, 2 %}
+  {% if heading_prefix == '# ' %}
+    {% assign homepage_title = first_line | remove_first: '# ' | strip %}
+    {% assign profile_markdown = profile_markdown | remove_first: first_line | lstrip %}
+  {% endif %}
+{% endif %}
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chenghao Xiang (项承昊)</title>
+  <title>{{ homepage_title | escape }}</title>
   <style>
     * { box-sizing: border-box; }
 
@@ -46,6 +59,10 @@ layout: null
     h1 { font-size: 1.6rem; }
     h2 { font-size: 1.35rem; }
     h3 { font-size: 1.12rem; }
+    .homepage-title {
+      margin: 0 0 clamp(1.25rem, 3vw, 2rem);
+      font-size: clamp(1.8rem, 4.5vw, 2.7rem);
+    }
     h1:first-child, h2:first-child { margin-top: 0; }
     main h2:not(:first-child) { margin-top: 1.8em; }
 
@@ -67,13 +84,18 @@ layout: null
 </head>
 <body>
   {% if homepage_sections.size == 2 %}
-  <div class="homepage homepage--columns">
-    <aside class="profile" aria-label="Profile">
-      {{ homepage_sections[0] | markdownify }}
-    </aside>
-    <main aria-label="Academic work">
-      {{ homepage_sections[1] | markdownify }}
-    </main>
+  <div class="homepage">
+    <header>
+      <h1 class="homepage-title">{{ homepage_title | escape }}</h1>
+    </header>
+    <div class="homepage--columns">
+      <aside class="profile" aria-label="Profile">
+        {{ profile_markdown | markdownify }}
+      </aside>
+      <main aria-label="Academic work">
+        {{ homepage_sections[1] | markdownify }}
+      </main>
+    </div>
   </div>
   {% else %}
   <main class="homepage">
